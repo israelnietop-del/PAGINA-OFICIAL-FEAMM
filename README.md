@@ -15,3 +15,8 @@ Prototipo ecuatoriano independiente de gestión de deportes de combate: eventos,
 
 ## Desarrollo
 Sitio estático en HTML, CSS y JavaScript. Abre `index.html` en un navegador. La ruta histórica `competencias.html` lleva a la mesa de control.
+
+## Directorio de Guayas
+La portada y la sección Academias incluyen GOYE MMA Academy (perfil aportado por su responsable) y seis escuelas identificadas mediante referencias públicas. Cada ficha conserva su fuente, y el directorio de academias ficticias está separado. No se asignan atletas, puntos, resultados ni afiliaciones a las academias reales. No constituye un ranking de equipos.
+
+La interfaz incluye animaciones de entrada y navegación, estados de interacción y compatibilidad con la preferencia de movimiento reducido del sistema.
